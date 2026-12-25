@@ -6,6 +6,12 @@ A native macOS menu bar app for your Bluetooth sit/stand desk (IKEA IDÅSEN with
 
 ![Standup popover](/images/popover.png)
 
+## Download
+
+**[Standup: Desk Remote Control on the Mac App Store](https://apps.apple.com/app/id6817507284)** — free, signed and updated automatically, for macOS 13 or newer. The App Store version adds meeting automation: the desk rises shortly before online meetings in your calendar and goes back down afterwards. More on [sagan.dev/apps/standup](https://sagan.dev/apps/standup).
+
+This repository is the open-source edition with manual control only; build it yourself as described below.
+
 Made by [Michal Sagan](https://sagan.dev) · [sagan.dev](https://sagan.dev). See the [changelog](CHANGELOG.md) for what is new.
 
 ## Features
@@ -25,7 +31,7 @@ Made by [Michal Sagan](https://sagan.dev) · [sagan.dev](https://sagan.dev). See
 
 ## Build & run
 
-There is no prebuilt release yet, so build it with Xcode:
+The ready-made app is on the [Mac App Store](https://apps.apple.com/app/id6817507284). To build the open-source edition yourself, use Xcode:
 
 ```sh
 git clone https://github.com/sagan-dev/Standup.git
